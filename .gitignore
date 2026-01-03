@@ -1,0 +1,25 @@
+# Virtual environment
+dreacht_venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Media
+media/
+!media/.gitkeep
+
+# Static collected
+staticfiles/
+
+# System
+.DS_Store
